@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "02_Notes/Национально-культурная специфика фразеологии.md",
+                "file": "03_Projects/План исследовательского проекта.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Национально-культурная специфика фразеологии"
+              "title": "План исследовательского проекта"
             }
           }
         ]
@@ -166,13 +166,23 @@
               "icon": "lucide-list",
               "title": "Структура"
             }
+          },
+          {
+            "id": "befa8ea3863369a6",
+            "type": "leaf",
+            "state": {
+              "type": "git-view",
+              "state": {},
+              "icon": "git-pull-request",
+              "title": "Source Control"
+            }
           }
-        ]
+        ],
+        "currentTab": 5
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -188,8 +198,9 @@
   },
   "active": "a07eb6257ae50c90",
   "lastOpenFiles": [
-    "02_Notes/Семантизация фразеологических единиц.md",
     "02_Notes/Национально-культурная специфика фразеологии.md",
+    "03_Projects/План исследовательского проекта.md",
+    "02_Notes/Семантизация фразеологических единиц.md",
     "02_Notes/Особенности значения фразеологизмов.md",
     "01_Literature/И.Б. Федотова - Педагогическая ценность изучения фразеологии.md",
     "00_Inbox/Проблема усвоения русской фразеологии иностранцами.md",
