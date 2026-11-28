@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "00_Inbox/Проблема усвоения русской фразеологии иностранцами.md",
+                "file": "01_Literature/И.Б. Федотова - Педагогическая ценность изучения фразеологии.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Проблема усвоения русской фразеологии иностранцами"
+              "title": "И.Б. Федотова - Педагогическая ценность изучения фразеологии"
             }
           }
         ]
@@ -186,10 +186,11 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "764e71a84e9db3dd",
+  "active": "a07eb6257ae50c90",
   "lastOpenFiles": [
-    "README.md",
     "00_Inbox/Проблема усвоения русской фразеологии иностранцами.md",
+    "01_Literature/И.Б. Федотова - Педагогическая ценность изучения фразеологии.md",
+    "README.md",
     "00_Inbox/Перв.md",
     "_Attachments",
     "_Templates",
